@@ -25,13 +25,21 @@ export default function Header() {
                 <Link
                   href={l.href}
                   aria-current={active ? "page" : undefined}
-                  className={`block border-b-4 py-3.5 font-medium transition-colors ${
+                  className={`group relative block py-3.5 font-medium transition-all duration-200 motion-reduce:transition-none ${
                     active
-                      ? "border-flag"
-                      : "border-transparent text-steel hover:text-papaya"
+                      ? "text-papaya"
+                      : "text-steel hover:-translate-y-0.5 hover:text-papaya motion-reduce:hover:translate-y-0"
                   }`}
                 >
                   {l.label}
+                  <span
+                    aria-hidden="true"
+                    className={`absolute inset-x-0 bottom-0 h-1 origin-left transition-transform duration-300 ease-out motion-reduce:transition-none ${
+                      active
+                        ? "scale-x-100 bg-flag"
+                        : "scale-x-0 bg-steel group-hover:scale-x-100"
+                    }`}
+                  />
                 </Link>
               </li>
             );
