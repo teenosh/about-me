@@ -2,7 +2,7 @@
 
 Личный сайт из двух страниц: кто я, чем работаю, мои проекты и чему хочу научиться.
 
-**Живая версия:** https://about-me-teenosh.vercel.app
+**Живая версия:** https://about-me-beige-one.vercel.app
 ## Стек
 
 - Next.js (App Router) и TypeScript
