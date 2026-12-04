@@ -26,7 +26,7 @@ export default function Hero() {
 
         <div className="mt-10 flex flex-wrap gap-3 sm:mt-14">
           {contacts.map((c) =>
-            c.href.startsWith("/") ? (
+            c.href.startsWith("/") && !c.href.endsWith(".pdf") ? (
               <Link key={c.label} href={c.href} className={primary}>
                 {c.label}
               </Link>
@@ -34,7 +34,7 @@ export default function Hero() {
               <a
                 key={c.label}
                 href={c.href}
-                {...(c.href.startsWith("http")
+                {...(c.href.startsWith("http") || c.href.endsWith(".pdf")
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {})}
                 className={outline}

@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Бекжан Болат (teenosh): страница о себе
 
-## Getting Started
+Личный сайт из двух страниц: кто я, чем работаю, мои проекты и чему хочу научиться.
 
-First, run the development server:
+**Живая версия:** <ССЫЛКА_НА_VERCEL>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Стек
+
+- Next.js (App Router) и TypeScript
+- Tailwind CSS v4: цвета палитры заданы токенами в `globals.css`
+- Шрифты Onest и Unbounded через `next/font` (с кириллицей)
+- Деплой на Vercel: каждый push в `main` собирается и выкатывается автоматически
+
+Сторонних библиотек для интерфейса и анимаций нет: наклон карточек и анимация навигации написаны на CSS и небольшом клиентском компоненте.
+
+## Структура
+
+```
+src/
+  app/
+    layout.tsx        общий каркас: шрифты, шапка, футер
+    page.tsx          страница «Обо мне»
+    projects/page.tsx страница «Проекты»
+    globals.css       Tailwind и цвета палитры
+  components/         Header, Hero, Stack, Interests, Learning,
+                      Projects, ProjectCard, Section, Footer
+  data/content.ts     весь текст сайта в одном месте
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Весь контент лежит в `src/data/content.ts`, поэтому текст правится без изменения компонентов.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Запуск локально
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/teenosh/about-me-with-claude.git
+cd about-me-with-claude
+npm install
+npm run dev
+```
 
-## Learn More
+Сайт откроется на http://localhost:3000. Проверка перед деплоем:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Как я делал сайт с AI
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Я собирал сайт в диалоге с Claude в браузере. Агента в репозитории не было: Claude писал код, а я вставлял его в проект, проверял, правил и делал коммиты сам.
 
-## Deploy on Vercel
+Как шли итерации:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Сетап.** Вместе разобрали стек: создание проекта на Next.js, репозиторий на GitHub, деплой на Vercel до написания контента, чтобы сразу видеть живую ссылку.
+2. **Контент.** Я описал себя и проекты свободным текстом и попросил оформить его так, чтобы сохранились мои формулировки и эмоции, но текст стал понятнее. Сразу поставил условие: поменьше слов, без повторов и без подписей вроде «страница о себе».
+3. **Дизайн.** Взял палитру из пяти цветов, которую выбрал сам. От Claude получил первый вариант одностраничного сайта.
+4. **Структура.** Предложил разбить сайт на две страницы с навигацией, чтобы показать роутинг и логичное разделение информации. Вместе решили не дробить дальше: контента немного, лишние клики мешают.
+5. **Проверка фактов.** Ссылки на репозитории проверил по реальным данным: например, в FoundersPC подтвердился стек Spring Boot.
+6. **Анимации.** Добавил наклон карточек проектов под курсором и анимацию плашек навигации. Условия: без библиотек, не на тач-экранах и с учётом настройки «уменьшить движение».
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Что делал сам: выбирал палитру и структуру, писал и проверял факты о проектах, запускал `npm run build`, делал коммиты, деплоил и проверял сайт.
+
+## Контакты
+
+- GitHub: [teenosh](https://github.com/teenosh)
+- Telegram: [@teenosh](https://t.me/teenosh)
+- Почта: bekzhan1900@gmail.com

@@ -18,10 +18,10 @@ const description =
   "Студент Computer Science (AITU). Бэкенд на Java Spring Boot и NestJS, игры на Unity и Unreal Engine.";
 
 export const metadata: Metadata = {
-  title: "Болат Бекжан (teenosh)",
+  title: "Бекжан Болат (teenosh)",
   description,
   openGraph: {
-    title: "Болат Бекжан (teenosh)",
+    title: "Бекжан Болат (teenosh)",
     description,
     type: "website",
   },

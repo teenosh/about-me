@@ -1,7 +1,7 @@
 // Весь текст сайта лежит здесь, чтобы править его в одном месте.
 
 export const profile = {
-  name: "Болат Бекжан",
+  name: "Бекжан Болат",
   nick: "teenosh",
   study: "Computer Science, AITU, 3 курс",
   intro:
@@ -10,6 +10,7 @@ export const profile = {
 
 export const contacts = [
   { label: "Мои проекты", href: "/projects" },
+  { label: "Резюме", href: "/resume.pdf" },
   { label: "GitHub", href: "https://github.com/teenosh" },
   { label: "Telegram", href: "https://t.me/teenosh" },
   { label: "bekzhan1900@gmail.com", href: "mailto:bekzhan1900@gmail.com" },
@@ -51,7 +52,7 @@ export const projects: Project[] = [
     description:
       "Авторизация, просмотр товаров, хеширование паролей и база данных: одни и те же функции я сделал дважды. FoundersPC на Spring Boot пишу по своей инициативе для друга, чья компания продаёт компьютеры и комплектующие. nest-js-auth-api на NestJS это учебный бэкенд для вымышленного магазина фэнтези-вещей.",
     role: "Разработчик",
-    stack: ["Java", "Spring Boot", "TypeScript", "NestJS", "PostgreSQL"],
+    stack: ["Java", "Spring Boot", "TypeScript", "NestJS", "PostgreSQL", "JWT"],
     links: [
       {
         label: "FoundersPC на GitHub",
@@ -67,7 +68,7 @@ export const projects: Project[] = [
     title: "evtol-ai-management",
     status: "Диплом, в разработке",
     description:
-      "Проверяем гипотезу, что ИИ управляет eVTOL лучше классического управления. Обучаем и тестируем модель на симуляциях. Репозиторий приватный.",
+      "Дипломный проект: симулятор полёта eVTOL (схема Lift+Cruise) и ИИ-модель, которая прогнозирует энергозатраты и время полёта. Проверяем гипотезу, что ИИ справляется лучше классического управления. Репозиторий приватный.",
     role: "Разработчик в команде из двух человек",
     stack: ["Python", "NumPy", "pandas", "scikit-learn", "Matplotlib"],
   },
