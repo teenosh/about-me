@@ -2,7 +2,7 @@
 
 Личный сайт из двух страниц: кто я, чем работаю, мои проекты и чему хочу научиться.
 
-**Живая версия:** about-me-beige-one.vercel.app
+**Живая версия:** https://about-me-teenosh.vercel.app
 ## Стек
 
 - Next.js (App Router) и TypeScript
@@ -31,8 +31,8 @@ src/
 ## Запуск локально
 
 ```bash
-git clone https://github.com/teenosh/about-me-with-claude.git
-cd about-me-with-claude
+git clone https://github.com/teenosh/about-me.git
+cd about-me
 npm install
 npm run dev
 ```
